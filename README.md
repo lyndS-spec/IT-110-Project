@@ -1,9 +1,13 @@
 # Personal Portfolio with Admin Dashboard
 
 Lyndy Fe B. Salise
+
 Final project 
+
 IT 110 - Web Systems and Technologies 
+
 Mr. El Villacampa
+
 
 A public portfolio with a private page where the owner can add, edit, and delete projects.
 
